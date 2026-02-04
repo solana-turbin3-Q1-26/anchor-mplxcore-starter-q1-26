@@ -7,7 +7,7 @@ mod error;
 use instructions::*;
 // use state::*;
 
-declare_id!("3feeK7HhTHmmr9ofcsNSb5QjQ6c8Vyhsko6E377Eo2yC");
+declare_id!("4gXxxVX88EPBQnCCBvLuV7MQWsfUuHUzpExkQhzicH44");
 
 #[program]
 pub mod anchor_mplxcore_q4_25 {
