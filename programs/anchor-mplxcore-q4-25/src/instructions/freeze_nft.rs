@@ -18,7 +18,8 @@ pub struct FreezeNft<'info> {
     pub asset: UncheckedAccount<'info>,
     #[account(
         mut,
-        owner = CORE_PROGRAM_ID @ MPLXCoreError::InvalidCollection
+        owner = CORE_PROGRAM_ID @ MPLXCoreError::InvalidCollection,
+        constraint = !collection.data_is_empty() @ MPLXCoreError::CollectionNotInitialized
     )]
     /// CHECK: This will also be checked by core
     pub collection: UncheckedAccount<'info>,
